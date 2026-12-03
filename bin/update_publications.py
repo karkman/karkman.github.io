@@ -3,6 +3,7 @@ import urllib.request
 import json
 import time
 import os
+import re
 
 # ORCID ID for Antti Karkman
 orcid_id = "0000-0003-0983-3319"
@@ -41,28 +42,41 @@ book_chapters = [doi for doi, type_ in doi_to_type.items() if type_ == 'book-cha
 print(f"Found {len(preprints)} preprints and {len(book_chapters)} book chapters")
 
 bibtex_entries = []
+seen_keys = {}
 for doi, work_type in doi_to_type.items():
     title = doi_to_title[doi]
-    
+
     try:
         req = urllib.request.Request(f"https://api.crossref.org/works/{doi}/transform/application/x-bibtex")
         with urllib.request.urlopen(req) as response:
             bib = response.read().decode().strip()
 
-            # Modify BibTeX to mark preprints and book chapters, and add badges
-            if bib.endswith('}'):
-                # Remove the closing brace
-                bib = bib[:-1].rstrip()
+        # Make the BibTeX key unique by appending a numeric suffix on collision
+        match = re.match(r"^(@\w+\{)([^,]+)(,)", bib)
+        if match:
+            prefix, key, suffix = match.groups()
+            base_key = key
+            counter = 2
+            while key in seen_keys:
+                key = f"{base_key}_{counter}"
+                counter += 1
+            seen_keys[key] = True
+            bib = f"{prefix}{key}{suffix}" + bib[match.end():]
 
-                # Add note field for preprints and book chapters
-                if work_type == "preprint":
-                    bib += ',\n  note = {Preprint}'
-                elif work_type == "book-chapter":
-                    bib += ',\n  note = {Book Chapter}'
+        # Modify BibTeX to mark preprints and book chapters, and add badges
+        if bib.endswith('}'):
+            # Remove the closing brace
+            bib = bib[:-1].rstrip()
 
-                # Add badges
-                bib += ',\n  altmetric={true},\n  dimensions={true}\n}'
-            bibtex_entries.append(bib)
+            # Add note field for preprints and book chapters
+            if work_type == "preprint":
+                bib += ',\n  note = {Preprint}'
+            elif work_type == "book-chapter":
+                bib += ',\n  note = {Book Chapter}'
+
+            # Add badges
+            bib += ',\n  altmetric={true},\n  dimensions={true}\n}'
+        bibtex_entries.append(bib)
         print(f"Fetched bib for DOI: {doi} (type: {work_type})")
     except Exception as e:
         print(f"Failed to fetch {doi}: {e}")
