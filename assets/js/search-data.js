@@ -32,14 +32,14 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Short version of my CV. The full version can be found from the PDF link",
+          description: "Short version of my CV. The full version is available as a PDF.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "From this page you can find links to the materials of my courses. All course materials all licensed with a GPL-3.0 license.",
+          description: "From this page you can find links to the materials of my courses. All course materials are licensed under GPL-3.0.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
