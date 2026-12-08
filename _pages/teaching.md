@@ -12,18 +12,17 @@ nav_order: 6
 Courses for the master's program in [Microbiology and Microbial Biotechnology (MMB)](https://www.helsinki.fi/en/degree-programmes/microbiology-and-microbial-biotechnology-masters-programme) at the [University of Helsinki](https://www.helsinki.fi/).
 
 - [Exploratory microbial genomics, MMB-127](https://github.com/karkman/MMB-127_Genomics)  
-  *Introduction to bacterial genome analysis, covering sequencing technologies, annotation pipelines, and comparative genomics. Focus on practical applications in microbial research through bioinformatics projects.*
+  _Introduction to bacterial genome analysis, covering sequencing technologies, annotation pipelines, and comparative genomics. Focus on practical applications in microbial research through bioinformatics projects._
 
 - [Environmental microbiology, MMB-117](https://github.com/karkman/MMB-117_EnvironmentalMicrobiology)  
-  *Amplicon-based analysis course combining laboratory work and bioinformatics. Covers 16S/ITS amplicon sequencing from sample processing to data analysis, with foundational microbial ecology concepts.*
+  _Amplicon-based analysis course combining laboratory work and bioinformatics. Covers 16S/ITS amplicon sequencing from sample processing to data analysis, with foundational microbial ecology concepts._
 
 - [Microbial metagenomics, MMB-901](https://github.com/karkman/MMB-901_Metagenomics)  
-  *Advanced metagenomics course covering both read-based and assembly-based analytical approaches. Focus on computational methods for functional and taxonomic characterization of microbial communities from sequencing data.*
-
+  _Advanced metagenomics course covering both read-based and assembly-based analytical approaches. Focus on computational methods for functional and taxonomic characterization of microbial communities from sequencing data._
 
 ## PhD courses
 
-Courses for PhD students on microbial bioinformatics.  
+Courses for PhD students on microbial bioinformatics.
 
 ### Past courses
 

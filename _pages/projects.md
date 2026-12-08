@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: 
+description:
 nav: true
 nav_order: 3
 ---
@@ -40,7 +40,7 @@ nav_order: 3
           <img src="{{ project.img | relative_url }}" alt="Graphical abstract for {{ project.title }}" class="img-fluid rounded z-depth-1" style="max-height: 400px; width: auto;">
         </div>
       {% endif %}
-      
+
       <div class="project-content">
         {{ project.content }}
       </div>
@@ -48,5 +48,7 @@ nav_order: 3
     {% unless forloop.last %}
       <hr style="margin-bottom: 60px;">
     {% endunless %}
-  {% endfor %}
+
+{% endfor %}
+
 </div>

@@ -11,14 +11,14 @@ profile:
   more_info: >
     <p>Room 3216</p>  
     <p>Biocenter 1, Viikki</p>  
-    <p>Helsinki, Finland</p>  
+    <p>Helsinki, Finland</p>
 
 latest_papers: true # includes a list of the 4 most recent papers
 social: true # includes social icons at the bottom of the page
 
 scholar:
   sort_by: year
-  order: descending  # can be either "ascending" or "descending"
+  order: descending # can be either "ascending" or "descending"
 
 announcements:
   enabled: false # includes a list of news items
@@ -31,8 +31,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a computational microbiologist and university lecturer in microbial bioinformatics at the University of Helsinki. I'm also one of the founders of [Aluke](https://www.aluke.fi).  
+I am a computational microbiologist and university lecturer in microbial bioinformatics at the University of Helsinki. I'm also one of the founders of [Aluke](https://www.aluke.fi).
 
-My research focuses on the environmental dimension of antimicrobial resistance. I am especially interested in studying the genes behind the resistance and how they emerge and move between bacteria, using computational tools to better understand these processes. You can find some of my publications below and all of them under [Publications]({% link _pages/publications.md %}). More information about current projects can be found under [Projects]({% link _pages/projects.md %}) and few examples of the workflows under [Repositories]({% link _pages/repositories.md %}).  
+My research focuses on the environmental dimension of antimicrobial resistance. I am especially interested in studying the genes behind the resistance and how they emerge and move between bacteria, using computational tools to better understand these processes. You can find some of my publications below and all of them under [Publications]({% link _pages/publications.md %}). More information about current projects can be found under [Projects]({% link _pages/projects.md %}) and few examples of the workflows under [Repositories]({% link _pages/repositories.md %}).
 
-In addition to research, I enjoy teaching and creating educational materials that help others learn bioinformatics and microbiology in a clear and practical way. I aim to make complex scientific ideas easier to understand and to support students and colleagues in their learning journeys. Learn more about my teaching under [Teaching]({% link _pages/teaching.md %}).  
+In addition to research, I enjoy teaching and creating educational materials that help others learn bioinformatics and microbiology in a clear and practical way. I aim to make complex scientific ideas easier to understand and to support students and colleagues in their learning journeys. Learn more about my teaching under [Teaching]({% link _pages/teaching.md %}).

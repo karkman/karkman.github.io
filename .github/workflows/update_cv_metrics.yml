@@ -2,7 +2,7 @@ name: Update CV Metrics
 
 on:
   schedule:
-    - cron: '0 0 1 * *' # Run automatically on the 1st of every month
+    - cron: "0 0 1 * *" # Run automatically on the 1st of every month
   workflow_dispatch: # Allow manual trigger from the GitHub Actions tab
 
 permissions:
@@ -18,7 +18,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          python-version: "3.x"
 
       - name: Run metrics update script
         run: python bin/update_cv_metrics.py
@@ -30,4 +30,3 @@ jobs:
           git add _data/cv.yml
           # Only commit if there are changes
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: Update CV metrics" && git push)
-          
