@@ -11,7 +11,7 @@ nav_order: 6
 
 Courses for the master's program in [Microbiology and Microbial Biotechnology (MMB)](https://www.helsinki.fi/en/degree-programmes/microbiology-and-microbial-biotechnology-masters-programme) at the [University of Helsinki](https://www.helsinki.fi/).
 
-- [Bacterial genomics, MMB-114](https://github.com/karkman/MMB-114_Genomics)  
+- [Exploratory microbial research - lab course, MMB-127](https://github.com/karkman/MMB-127_Genomics)  
   *Introduction to bacterial genome analysis, covering sequencing technologies, annotation pipelines, and comparative genomics. Focus on practical applications in microbial research through bioinformatics projects.*
 
 - [Environmental microbiology, MMB-117](https://github.com/karkman/MMB-117_EnvironmentalMicrobiology)  
@@ -25,13 +25,10 @@ Courses for the master's program in [Microbiology and Microbial Biotechnology (M
 
 Courses for PhD students on microbial bioinformatics.  
 
-### Current courses
+### Past courses
 
 - [MBDP Metagenomics 2026, University of Helsinki, Finland](https://github.com/MBDP-bioinformatics-courses/MBDP_Metagenomics_2026)
 - [MBDP Genomics 2024, University of Helsinki, Finland](https://github.com/MBDP-bioinformatics-courses/MBDP_Genomics_2024)
-
-### Past courses
-
 - [MBDP Metagenomics 2024, University of Helsinki, Finland](https://github.com/MBDP-bioinformatics-courses/MBDP_Metagenomics_2024)
 - [Microbiome Summer School 2024, Turku, Finland](https://github.com/karkman/MicrobiomeSummerSchool2024)
 - [Environmental Metagenomics 2023, Physalia, online](https://github.com/karkman/Physalia_EnvMetagenomics_2023)
