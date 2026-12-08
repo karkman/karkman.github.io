@@ -9,7 +9,7 @@ github_repos:
   - karkman/GlobalSewage
 
 repo_descriptions:
-  karkman/MMB-127_Genomics: "Whole genome analysis teaching for the course 'MMB-127 Exploratory microbial research - lab course' of the University of Helsinki."
+  karkman/MMB-127_Genomics: "Whole genome analysis teaching for the course 'MMB-127 Exploratory microbial genomics' of the University of Helsinki."
   karkman/MMB-901_Metagenomics: "MMB-901 metagenomics course repository"
   karkman/MMB-117_EnvironmentalMicrobiology: "Course repository for Environmental microbiology course (MMB-117) at the University of Helsinki."
   karkman/crAssphage_project: "Source code for the crAssphage project"

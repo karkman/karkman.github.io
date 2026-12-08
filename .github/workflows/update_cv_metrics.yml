@@ -5,6 +5,9 @@ on:
     - cron: '0 0 1 * *' # Run automatically on the 1st of every month
   workflow_dispatch: # Allow manual trigger from the GitHub Actions tab
 
+permissions:
+  contents: write
+
 jobs:
   update-cv-metrics:
     runs-on: ubuntu-latest

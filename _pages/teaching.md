@@ -11,7 +11,7 @@ nav_order: 6
 
 Courses for the master's program in [Microbiology and Microbial Biotechnology (MMB)](https://www.helsinki.fi/en/degree-programmes/microbiology-and-microbial-biotechnology-masters-programme) at the [University of Helsinki](https://www.helsinki.fi/).
 
-- [Exploratory microbial research - lab course, MMB-127](https://github.com/karkman/MMB-127_Genomics)  
+- [Exploratory microbial genomics, MMB-127](https://github.com/karkman/MMB-127_Genomics)  
   *Introduction to bacterial genome analysis, covering sequencing technologies, annotation pipelines, and comparative genomics. Focus on practical applications in microbial research through bioinformatics projects.*
 
 - [Environmental microbiology, MMB-117](https://github.com/karkman/MMB-117_EnvironmentalMicrobiology)  
